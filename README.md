@@ -14,7 +14,7 @@ Built solo for the Since AI Hackathon 2026 (Bayer challenge). Checks whether an 
 Browser-based demoscene builder for beginners, designed and built solo in 20 hours. Onboarding, 21 learning paths, real-time effects, empty and error states, and offline export. TanStack Start, React 19, TypeScript, and Canvas API, no backend. 2nd place (132 points, 13 finalists) at the Assembly Summer 2026 Fix It Competition. Source is private; see the live app.
 
 ### [AI Insight Engine](https://github.com/ztothez/AI-Insight-Engine)
-Code quality and security auditor built on RAG, LLM agents, and vector search. FastAPI backend with async Python, PostgreSQL/pgvector semantic search over 20,875 embeddings from 8 security references, LangGraph ReAct agent with custom tools, Redis caching, Pydantic validation, prompt-injection checks, and GitHub Actions CI. Evaluation dataset with 18 OWASP and clean-code cases (latest recorded 15-case run: 7/15 passing, up from 5/15 baseline).
+Code quality and security auditor built on RAG, LLM agents, and vector search. FastAPI backend with async Python, PostgreSQL/pgvector semantic search over 20,875 embeddings from 8 security references, LangGraph ReAct agent with custom tools, Redis caching, Pydantic validation, prompt-injection checks, and GitHub Actions CI. Includes an 18-case OWASP and clean-code evaluation dataset.
 
 ### [AegisOps AI](https://github.com/ztothez/aegisops-ai)
 4-agent LangGraph pipeline built for the AMD Developer Hackathon 2026. Converts MITRE ATT&CK techniques into Sigma detection rules, SOC response guidance, and validation scores. Public Hugging Face Spaces deploy (Docker, nginx); demo mode for reliability with a vLLM/ROCm inference path on AMD Instinct MI300X (Llama 3.3 70B + Qwen2.5-3B verifier).
