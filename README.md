@@ -10,7 +10,7 @@ Open-source MCP server and deterministic quality gate for AI-built UI (npm `@zto
 ### [Reuse Gate](https://github.com/ztothez/Reuse-gate)
 Built solo for the Since AI Hackathon 2026 (Bayer challenge). Checks whether an existing report can be reused, repaired, extended, migrated, or retired before building a new dashboard. Uses an LLM with allow-listed output (rule parser fallback) for intent parsing and deterministic Python for evidence scoring, decisions, specs, and release gates, with human approval.
 
-### [SceneStart](https://scenestart.lovable.app)
+### [SceneStart](https://scenestart.ztothez.com)
 Browser-based demoscene builder for beginners, designed and built solo in 20 hours. Onboarding, 21 learning paths, real-time effects, empty and error states, and offline export. TanStack Start, React 19, TypeScript, and Canvas API, no backend. 2nd place (132 points, 13 finalists) at the Assembly Summer 2026 Fix It Competition. Source is private; see the live app.
 
 ### [AI Insight Engine](https://github.com/ztothez/AI-Insight-Engine)
