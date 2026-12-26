@@ -5,7 +5,7 @@ Finishing MSc (Tech.) in **Information Technology** at the University of Turku (
 
 ## Featured Projects
 ### [ZtotheZ Design Engineering](https://github.com/ztothez/ztothez-design-engineering)
-Open-source MCP server and deterministic quality gate for AI-built UI (npm `@ztothez/design-engineering` v3.1.1). Turns product intent, interface truth, information hierarchy, accessibility, and browser evidence into enforceable, evidence-backed contracts. 31 scoped MCP tools, automated repository audits, browser verification, and 247 automated tests.
+Open-source MCP server and deterministic quality gate for AI-built UI (npm `@ztothez/design-engineering` v3.1.2). Turns product intent, interface truth, information hierarchy, accessibility, and browser evidence into enforceable, evidence-backed contracts. 31 scoped MCP tools, automated repository audits, browser verification, and 250 automated tests.
 
 ### [Reuse Gate](https://github.com/ztothez/Reuse-gate)
 Built solo for the Since AI Hackathon 2026 (Bayer challenge). Checks whether an existing report can be reused, repaired, extended, migrated, or retired before building a new dashboard. Uses an LLM with allow-listed output (rule parser fallback) for intent parsing and deterministic Python for evidence scoring, decisions, specs, and release gates, with human approval.
