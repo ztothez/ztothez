@@ -1,7 +1,7 @@
 # Hi, I'm Roosa
 I build AI systems and software tools end-to-end: multi-agent pipelines, LLM integrations, Python backends, REST APIs, and automation workflows. I use AI coding tools by default and make their output prove itself with tests, evidence, and clear system boundaries. My background is in cybersecurity, which shapes how I think about reliability, failure modes, and systems that have to work unsupervised.
 
-Finishing MSc (Tech.) in **Information Technology** at the University of Turku (Robotics and Autonomous Systems; Multidisciplinary AI Module, 47 ECTS), expected fall 2027. AI-related master's thesis planned, not yet started. Based in Turku, Finland.
+Finishing MSc (Tech.) in **Information Technology** at the University of Turku (Robotics and Autonomous Systems; Multidisciplinary AI Module, 47 ECTS), expected fall 2027 / 2028. AI-related master's thesis planned, not yet started. Based in Turku, Finland.
 
 ## Featured Projects
 ### [ZtotheZ Design Engineering](https://github.com/ztothez/ztothez-design-engineering)
@@ -14,7 +14,7 @@ Built solo for the Since AI Hackathon 2026 (Bayer challenge). Checks whether an 
 Browser-based demoscene builder for beginners, designed and built solo in 20 hours. Onboarding, 21 learning paths, real-time effects, empty and error states, and offline export. TanStack Start, React 19, TypeScript, and Canvas API, no backend. 2nd place (132 points, 13 finalists) at the Assembly Summer 2026 Fix It Competition. Source is private; see the live app.
 
 ### [AI Insight Engine](https://github.com/ztothez/AI-Insight-Engine)
-Code quality and security auditor built on RAG, LLM agents, and vector search. FastAPI backend with async Python, PostgreSQL/pgvector semantic search over 20,875 embeddings from 8 security references, LangGraph ReAct agent with custom tools, Redis caching, Pydantic validation, prompt-injection checks, and GitHub Actions CI. Includes an 18-case OWASP and clean-code evaluation dataset.
+Browser demo ([ai-insight-engine.ztothez.com](https://ai-insight-engine.ztothez.com), no hosted backend) of a code quality and security auditor built on RAG, LLM agents, and vector search. FastAPI backend with async Python, PostgreSQL/pgvector semantic search over 20,874 embeddings from 8 security references, LangGraph ReAct agent with custom tools, Redis caching, Pydantic validation, prompt-injection checks, and GitHub Actions CI. Includes an 18-case OWASP and clean-code evaluation dataset.
 
 ### [AegisOps AI](https://github.com/ztothez/aegisops-ai)
 4-agent LangGraph pipeline built for the AMD Developer Hackathon 2026. Converts MITRE ATT&CK techniques into Sigma detection rules, SOC response guidance, and validation scores. Public Hugging Face Spaces deploy (Docker, nginx); demo mode for reliability with a vLLM/ROCm inference path on AMD Instinct MI300X (Llama 3.3 70B + Qwen2.5-3B verifier).
