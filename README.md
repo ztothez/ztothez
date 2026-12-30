@@ -1,7 +1,7 @@
 # Hi, I'm Roosa
 I build AI systems and software tools end-to-end: multi-agent pipelines, LLM integrations, Python backends, REST APIs, and automation workflows. I use AI coding tools by default and make their output prove itself with tests, evidence, and clear system boundaries. My background is in cybersecurity, which shapes how I think about reliability, failure modes, and systems that have to work unsupervised.
 
-Finishing MSc (Tech.) in **Information Technology** at the University of Turku (Robotics and Autonomous Systems; Multidisciplinary AI Module, 47 ECTS), expected fall 2027 / 2028. AI-related master's thesis planned, not yet started. Based in Turku, Finland.
+Finishing MSc (Tech.) in **Information Technology** at the University of Turku (Robotics and Autonomous Systems; Multidisciplinary AI Module, 47 ECTS), expected 2028 (earliest fall 2027, depending on course scheduling). AI-related master's thesis planned, not yet started. Based in Turku, Finland.
 
 ## Featured Projects
 ### [ZtotheZ Design Engineering](https://github.com/ztothez/ztothez-design-engineering)
